@@ -470,7 +470,7 @@ noscript .reveal{opacity:1}
   <div class="gal reveal d2">
     <button class="g1" type="button" data-i="0" aria-label="Open photo 1"><img src="Prewed%2001.jpeg" alt="Prewedding photo 1" loading="lazy"></button>
     <button class="g2" type="button" data-i="1" aria-label="Open photo 2"><img src="Prewed%2002.jpeg" alt="Prewedding photo 2" loading="lazy"></button>
-    <button class="g3" type="button" data-i="2" aria-label="Open photo 3"><img src="assets/prewed-03.jpg" alt="Prewedding photo 3" loading="lazy"></button>
+    <button class="g3" type="button" data-i="2" aria-label="Open photo 3"><img src="Prewed%2003.jpeg" alt="Prewedding photo 3" loading="lazy"></button>
   </div>
 </section>
 
@@ -702,7 +702,7 @@ $('#calBtn').addEventListener('click',()=>{
 
 /* ---------- lightbox ---------- */
 (function lightbox(){
-  const srcs=['Prewed%2001.jpeg','Prewed%2002.jpeg','assets/prewed-03.jpg'];
+  const srcs=['Prewed%2001.jpeg','Prewed%2002.jpeg','Prewed%2003.jpeg'];
   const lb=$('#lightbox'), img=$('img',lb); let i=0, sx=null;
   const show=n=>{ i=(n+srcs.length)%srcs.length; img.src=srcs[i]; img.alt='Prewedding photo '+(i+1); };
   const open=n=>{ show(n); lb.classList.add('on'); };
